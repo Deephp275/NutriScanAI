@@ -1,0 +1,7 @@
+{
+  "name": "NutriScan AI",
+  "description": "An intelligent calorie and macro tracker that uses Gemini AI to analyze food from text or images with high accuracy.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
